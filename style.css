@@ -1,0 +1,10 @@
+body {
+    background-color: aqua;
+    margin: 500px;
+}
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: aqua;
+}
